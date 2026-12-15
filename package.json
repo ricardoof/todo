@@ -14,9 +14,11 @@
     "class-variance-authority": "^0.7.1",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
+    "react-router": "^8.5.4",
     "tailwindcss": "^4.3.3"
   },
   "devDependencies": {
+    "@biomejs/biome": "2.6.11",
     "@eslint/js": "^10.0.1",
     "@types/node": "^24.13.3",
     "@types/react": "^19.2.18",
